@@ -1,0 +1,23 @@
+# LiveKit 自托管配置（开发 / 局域网）
+# 文档: https://docs.livekit.io/home/self-hosting/deployment/
+
+port: 7880
+
+rtc:
+  tcp_port: 7881
+  udp_port: 7882
+  port_range_start: 50000
+  port_range_end: 50100
+  use_external_ip: false
+  # 本机开发保持 127.0.0.1；局域网其他设备访问时改为宿主机局域网 IP，例如 192.168.1.100
+  node_ip: 127.0.0.1
+
+keys:
+  devkey: secret_dev_key_12345789012345678
+
+logging:
+  level: info
+
+room:
+  auto_create: true
+  empty_timeout: 300
